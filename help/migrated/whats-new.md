@@ -6,9 +6,9 @@ exl-id: da46f186-3ff3-422a-af49-31c7405fd584
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: b05fc0d33acf0b594a64f3ad4aa9a5c8e570ab30
+source-git-commit: ef9a0b2025b894d8bf1211ab868d6a8e21426570
 workflow-type: tm+mt
-source-wordcount: '4748'
+source-wordcount: '4825'
 ht-degree: 2%
 ---
 
@@ -88,6 +88,12 @@ Report Builder에서 지원하는 차트 유형은 다음과 같습니다.
 ### 강사 승인 또는 자동 완료
 
 이제 작성자는 파일 제출에 강사 승인이 필요한지 또는 자동으로 완료되는지를 선택할 수 있습니다. 이 설정은 평가 계획과는 별개입니다.
+
+## NRPS에 대한 LTI 지원
+
+이제 Adobe Learning Manager은 학습 도구 상호 운용성의 선택 사항인 이름 및 역할 프로비저닝 서비스 끝점을 통해 사용자 정의 학습자 속성을 읽습니다. 또한 실행 요청에서도 읽습니다. 국가 또는 구/군/시 등의 속성은 그룹화 가능한 프로필 필드에 저장됩니다. 시작 매개 변수에는 Adobe Learning Manager에서 인식할 수 있도록 필요한 접두어가 필요합니다. Moodle과 같은 일부 학습 시스템에서는 이 끝점을 지원하지 않습니다. 통합 설명서에서 자세히 알아보십시오.
+
+[자세히 알아보기](/help/migrated/integration-admin/feature-summary/lti-support-for-nrps.md)
 
 ## 학습자 도우미용 모델 컨텍스트 프로토콜 서버
 
