@@ -6,9 +6,9 @@ exl-id: da46f186-3ff3-422a-af49-31c7405fd584
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: b05fc0d33acf0b594a64f3ad4aa9a5c8e570ab30
+source-git-commit: ef9a0b2025b894d8bf1211ab868d6a8e21426570
 workflow-type: tm+mt
-source-wordcount: '4748'
+source-wordcount: '4825'
 ht-degree: 2%
 ---
 
@@ -88,6 +88,12 @@ Report Builder에서 지원하는 차트 유형은 다음과 같습니다.
 ### 강사 승인 또는 자동 완료
 
 이제 작성자는 파일 제출에 강사 승인이 필요한지 또는 자동으로 완료되는지를 선택할 수 있습니다. 이 설정은 평가 계획과는 별개입니다.
+
+## NRPS에 대한 LTI 지원
+
+이제 Adobe Learning Manager은 학습 도구 상호 운용성의 선택 사항인 이름 및 역할 프로비저닝 서비스 끝점을 통해 사용자 정의 학습자 속성을 읽습니다. 또한 실행 요청에서도 읽습니다. 국가 또는 구/군/시 등의 속성은 그룹화 가능한 프로필 필드에 저장됩니다. 시작 매개 변수에는 Adobe Learning Manager에서 인식할 수 있도록 필요한 접두어가 필요합니다. Moodle과 같은 일부 학습 시스템에서는 이 끝점을 지원하지 않습니다. 통합 설명서에서 자세히 알아보십시오.
+
+[자세히 알아보기](/help/migrated/integration-admin/feature-summary/lti-support-for-nrps.md)
 
 ## 학습자 도우미용 모델 컨텍스트 프로토콜 서버
 
@@ -305,7 +311,6 @@ Adobe Workfront에서 취소된 세션은 수동 단계 없이 마이그레이�
 
 이제 관리자는 공공 아카데미에 나타나는 특정 카탈로그를 선택할 수 있습니다. 해당 카탈로그만 익명 방문자가 검색하고 검색 엔진과 AI 비서가 인덱싱할 수 있으므로 테스트 과정 또는 내부 콘텐츠는 비공개로 유지됩니다.
  
-
 ### 검색 엔진 및 AI 도우미(Beta)에서 찾을 수 있음
 
 이제 Adobe Learning Manager은 Google과 같은 검색 엔진과 ChatGPT, Claude, Gemini와 같은 AI 도우미를 통해 공공 아카데미를 발견하게 할 수 있습니다. 그러면 사용자의 아카데미가 지정한 검색 결과 및 AI 생성 답변에 강의가 표시됩니다.
