@@ -3,10 +3,10 @@ user-guide-title: Adobe Learning Manager 안내서
 breadcrumb-title: Learning Manager
 user-guide-description: Adobe Learning Manager 설명서
 nudge: true
-source-git-commit: b41600793d54a08999e5e4aacf29840dd4365b33
+source-git-commit: f00d2be7e631c4c16cde39f504897731a12acd37
 workflow-type: tm+mt
-source-wordcount: '1946'
-ht-degree: 31%
+source-wordcount: '1941'
+ht-degree: 32%
 ---
 
 # Adobe Learning Manager 사용자 가이드 {#using}
@@ -203,7 +203,7 @@ ht-degree: 31%
     * [Webhook](/help/migrated/integration-admin/feature-summary/webhooks.md)
     * [Webhook 사용 안내서](/help/migrated/integration-admin/feature-summary/webhooks-usage-guide.md)
     * [강사의 LO 인스턴스 편집에 대한 Webhook 이벤트](/help/migrated/integration-admin/feature-summary/webhook-instructor-edits.md)
-    * [Webhook을 사용한 Go1 완료 추적](/help/migrated/integration-admin/feature-summary/go1-webhooks.md)
+    * Webhook을 사용한 [Go1 완료 추적](/help/migrated/integration-admin/feature-summary/go1-webhooks.md)
   * [신빙하](integration-admin/feature-summary/credly-integration.md)
   * [학습 도구 상호 운용성](/help/migrated/integration-admin/feature-summary/learning-tools-interoperability.md)
   * [LTI 딥 링크](/help/migrated/integration-admin/feature-summary/lti-deep-links.md)
@@ -433,7 +433,6 @@ ht-degree: 31%
   * [Experience League에서 지원 티켓을 제출하는 방법](/help/migrated/how-to-submit-support-ticket.md)
   * [Adobe Learning Manager에서 체험판 계정 만들기](/help/migrated/create-trial-account.md)
 * API 변경 사항 {#api-changes}
-  * [증분 사용자 보고서(작업 API)](/help/migrated/incremental-user-report.md)
   * [2026년 12월 릴리스의 API 변경 사항](/help/migrated/api-changes-dec-2026.md)
   * [2026년 9월 릴리스의 API 변경 사항](/help/migrated/api-changes-sep-2026.md)
   * [2026년 8월 릴리스의 API 변경 사항](/help/migrated/api-changes-august-2026.md)
