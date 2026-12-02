@@ -3,7 +3,7 @@ description: Adobe Learning Manager 2026년 8월 릴리스의 새로운 기능 �
 jcr-language: en_us
 title: Adobe Learning Manager 2026년 8월 릴리스의 새로운 기능
 exl-id: da46f186-3ff3-422a-af49-31c7405fd584
-source-git-commit: 123ab618e2e052ef63800463be939de93b5eb99f
+source-git-commit: fea5a3eb1eddc5622c70103374f8b705a6b75534
 workflow-type: tm+mt
 source-wordcount: '2644'
 ht-degree: 0%
@@ -228,7 +228,7 @@ Report Builder은 관리자에게 Adobe Learning Manager 다른 곳에서 사용
 |---|---|
 | **MQA: 최신 대 최고 점수** | 다중 시도 모듈의 경우 작성자는 이제 최신 시도 점수를 학습자 성적 증명서에 기록하고 성적 증명서 계산에 사용할지 여부를 선택할 수 있습니다. 최신은 기존 기본값이었으며 설정이 구성되지 않은 경우 그대로 유지됩니다. 자세한 내용은 [작성자용 Gradebook](/help/migrated/authors/feature-summary/alm-author-gradebook.md#configurescoresettingsmultipleattempts)에 대해 자세히 알아보세요. |
 | **콘텐츠 라이브러리에서 콘텐츠 미리 보기** | 작성자는 이제 업로드된 콘텐츠 파일을 강의에 추가하기 전에 콘텐츠 라이브러리에서 바로 미리 볼 수 있습니다. [콘텐츠 라이브러리 미리 보기](/help/migrated/authors/feature-summary/content-library.md#previewcontentlibrary)에 대해 자세히 알아보세요. |
-| **증분 사용자 보고서** | 새로운 API 기반 사용자 보고서는 마지막 요청 이후 생성 또는 수정된 사용자만 반환하여 자동화된 사용자 동기화 워크플로를 사용하는 대규모 계정의 데이터 전송을 줄입니다. [증분 사용자 보고서](/help/migrated/incremental-user-report.md)에 대해 자세히 알아보세요. |
+| **증분 사용자 보고서** | 새로운 API 기반 사용자 보고서는 마지막 요청 이후 생성 또는 수정된 사용자만 반환하여 자동화된 사용자 동기화 워크플로를 사용하는 대규모 계정의 데이터 전송을 줄입니다. [증분 사용자 보고서](/help/migrated/api-changes-august-2026.md#incremental-user-report)에 대해 자세히 알아보세요. |
 | fluidic player의 **11개 새 언어** | 이제 Fluidic Player는 오른쪽에서 왼쪽 방향(RTL) 스크립트 지원을 포함하여 11개의 추가 언어를 지원합니다. [Fluidic Player](/help/migrated/learners/feature-summary/fluidic-player.md)에 대해 자세히 알아보십시오. |
 | **LTI 모듈 마이그레이션** | 이제 기존 LTI 1.1 모듈을 마이그레이션 도구를 사용하여 LTI 1.3으로 마이그레이션할 수 있습니다. [모듈의 LTI 마이그레이션](/help/migrated/integration-admin/feature-summary/migration-manual.md#migrationofltimodules)에 대해 자세히 알아보십시오. |
 | **전자 메일 작성기: 서식 있는 텍스트 편집기 지원** | 이제 Adobe Learning Manager의 이메일 템플릿은 서식 있는 텍스트 서식, 첨부 파일 및 사용자 정의 자동화를 지원합니다. [전자 메일 작성기](/help/migrated/administrators/feature-summary/email-builder.md)에 대해 자세히 알아보세요. |
