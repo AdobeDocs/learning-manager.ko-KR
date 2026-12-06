@@ -6,9 +6,9 @@ exl-id: f876ff9a-69d0-4317-883e-5d4a947aba29
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: c061ccbefe8d40154220587796062d335e35de77
+source-git-commit: 374e4c4191fad77cf58e9261bc15b050cd5c074b
 workflow-type: tm+mt
-source-wordcount: '1637'
+source-wordcount: '1662'
 ht-degree: 0%
 ---
 
@@ -97,6 +97,8 @@ AI는 Virtual Coach를 강화하기 위해 각각 특정 작업을 수행하는 
 ## 점수 매기기 방법
 
 모든 역할극은 **지식 점수**(학습자가 필수 주제를 다루었는지, 정확한 정보를 제공했는지 여부)와 **스타일 점수**(학습자가 전달하는 방법 — 속도, 명확성, 필러 단어, 문장 길이 및 에너지)로 구성된 전체 점수를 생성합니다. 작성자는 시나리오를 구성할 때 각 구성 요소의 가중치를 설정합니다. 이러한 점수를 계산하는 방법과 보고서를 해석하는 방법에 대한 전반적인 분석을 이해합니다. [가상 코치 성능 보고서 이해](/help/migrated/learners/feature-summary/virtual-coach/understand-virtual-coach-performance-report.md)에 대해 알아보세요.
+
+합격점, 주제 가중치, 지식/스타일 비율은 역할극이 게시되면 잠깁니다. 자세한 내용은 [게시 후 잠긴 설정](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md#settings-locked-after-publishing)을 참조하세요.
 
 ## 주요 기능
 

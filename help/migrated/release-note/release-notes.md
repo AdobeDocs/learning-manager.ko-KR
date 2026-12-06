@@ -7,9 +7,9 @@ exl-id: ae9251b6-5326-42c2-881e-2ab3393d9e17
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: ef9a0b2025b894d8bf1211ab868d6a8e21426570
+source-git-commit: 20a0924f2fb9abe907806aae75fc4da118c33c84
 workflow-type: tm+mt
-source-wordcount: '40424'
+source-wordcount: '40487'
 ht-degree: 55%
 ---
 # Adobe Learning Manager 릴리스 정보
@@ -77,15 +77,15 @@ Adobe Learning Manager 2026년 12월 릴리스에는 Report Builder 차트와 �
 
 [자세히 알아보기](/help/migrated/administrators/feature-summary/safe-exam-browser.md)
 
-**로그인하지 않는 개선 사항:** 이제 Learning Manager에서 사용자가 로그인하지 않고도 학습 콘텐츠에 대한 액세스를 제어할 수 있습니다.
+**로그인하지 않은 환경 개선 사항:** Adobe Learning Manager은 관리자가 학습 콘텐츠에 대한 공개 액세스를 관리하고 로그인하지 않은 방문자, 검색 엔진 및 AI 도우미가 학습 항목을 검색하는 방법을 제어할 수 있는 중앙 집중식 구성 페이지인 공개 카탈로그를 도입합니다.
 
-* **로그인하지 않고 콘텐츠 사용:** 관리자는 계정에 대해 로그인하지 않은 액세스 권한을 켜거나 끕니다. 작성자는 로그인하지 않고도 전체 과정 또는 특정 모듈을 사용할 수 있게 됩니다. 학습 경로 및 인증은 강의 설정을 따릅니다. 자가 진행식 콘텐츠만 지원됩니다.
-* **공개 카탈로그:** 관리자가 공개 아카데미에 표시할 카탈로그를 선택합니다.
-* **검색 엔진 및 AI 도우미(베타)에 의한 검색:** 공개 학원은 검색 엔진 및 AI 도우미에 의해 검색될 수 있습니다. 각 아카데미는 자체 사이트맵과 robots.txt를 가져오며 Learning Manager는 메타 제목, 메타 설명 및 구조화된 데이터를 자동으로 생성합니다. 이 기능을 사용하려면 기본 Adobe Learning Manager에서 사용자 정의 도메인이 필요합니다.
+통합 책임자가 이전에 사용할 수 있었던 TDA(교육 데이터 액세스) 커넥터는 더 이상 사용되지 않으며, 이제 해당 기능을 공개 카탈로그 설정에서 사용할 수 있습니다.  관리자는 공개 카탈로그 설정의 데이터 전달에서 허용 목록 도메인 및 데이터 검색을 관리하고 서비스 끝점을 검색할 수 있습니다.
 
->[!NOTE]
->
->이 기능에 대한 설명서는 곧 제공될 예정입니다.
+**공개 카탈로그의 작동 방식**
+
+* 관리자는 고급 설정에서 공개 카탈로그를 활성화하고, 공개 아카데미에 표시할 카탈로그를 선택한 다음 검색 엔진 및 AI 도우미가 공개 학습 페이지를 검색하는 방법을 제어할 수 있습니다. Adobe Learning Manager은 또한 자동으로 생성된 사이트맵, robots.txt 파일 및 구조화된 데이터를 통해 검색 기능을 지원합니다. 자세한 내용은 [로그인하지 않은 환경](../administrators/feature-summary/non-logged-in-experience.md)을 참조하세요.
+* 작성자는 공개 카탈로그를 통해 사용할 수 있는 학습 콘텐츠를 만들고 관리할 수 있습니다. 자세한 내용은 [로그인하지 않은 과정 만들기](/help/migrated/authors/feature-summary/non-logged-in-course.md)를 참조하세요.
+* 학습자는 로그인하지 않고도 공개적으로 사용 가능한 학습 콘텐츠를 탐색하고, 검색 엔진과 AI 비서를 통해 관련 학습 기회를 발굴할 수 있습니다. 자세한 내용은 [로그인하지 않고 강의 탐색](../learners/feature-summary/non-logged-in-course-learners.md)을 참조하세요.
 
 **가상 코치:** 가상 코치는 AI로 구동되는 역할 수행 및 코칭 솔루션으로, 학습자가 사실적인 직장 대화를 연습할 수 있도록 합니다. 9개 언어를 지원하며, 개별 작업 지원으로 사용하거나 강의에 내장할 수 있습니다.
 

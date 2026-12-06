@@ -6,13 +6,15 @@ exl-id: c33ec5e4-0e96-4452-ada7-d48f9c71a123
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: c061ccbefe8d40154220587796062d335e35de77
+source-git-commit: 374e4c4191fad77cf58e9261bc15b050cd5c074b
 workflow-type: tm+mt
-source-wordcount: '926'
+source-wordcount: '969'
 ht-degree: 0%
 ---
 
 # 강의에 가상 코치 역할극 추가
+
+## 개요
 
 Publish은 작업 지원으로 Virtual Coach 역할극을 추가한 다음 학습자가 구조화된 학습 여정의 일부로 액세스할 수 있도록 강의에 추가합니다.
 
@@ -65,6 +67,8 @@ Virtual Coach 역할극은 강의에 직접 추가되지 않습니다. 대신 �
 >[!NOTE]
 >
 >역할극 콘텐츠에 대한 변경을 포함하여 작업 지원에 대한 모든 업데이트는 추가된 모든 과정에 자동으로 반영됩니다. 롤플레이가 공식 평가의 일부인 경우 학습자가 최신 버전을 볼 수 있도록 변경한 후 작업 지원을 다시 게시합니다.
+>
+>합격 점수, 주제 가중치, 지식/스타일 비율 또는 학습자 프레젠테이션 업로드 옵션에는 적용되지 않습니다. 역할 놀이가 게시되면 잠기므로 작업 지원을 업데이트해도 역할 놀이가 변경되지 않습니다. 자세한 내용은 [게시 후 잠긴 설정](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md#settings-locked-after-publishing)을 참조하세요.
 
 ## 학습 여정의 일부로 Virtual Coach 패키징
 

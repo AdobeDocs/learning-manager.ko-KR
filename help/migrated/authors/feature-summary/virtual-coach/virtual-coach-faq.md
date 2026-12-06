@@ -6,9 +6,9 @@ exl-id: b8955b04-4655-413a-b570-a05b1f76285c
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: c061ccbefe8d40154220587796062d335e35de77
+source-git-commit: 374e4c4191fad77cf58e9261bc15b050cd5c074b
 workflow-type: tm+mt
-source-wordcount: '1904'
+source-wordcount: '1960'
 ht-degree: 0%
 ---
 
@@ -29,9 +29,10 @@ Virtual Coach 역할극 구성 및 문제 해결에 대한 일반적인 질문�
 
 4. **AI 공동 생성 도우미에 대한 좋은 프롬프트를 작성하려면 어떻게 해야 합니까?**
 시나리오의 개요를 설명하는 간단한 설명을 입력하십시오(예: `Handling price objections in enterprise sales` 또는 `Pitching our new product to a buying committee`). 그런 다음 AI 어시스턴트는 개요, AI 페르소나 및 평가 항목을 빌드하는 데 도움이 되는 후속 질문을 합니다. 상황, 인물의 역할과 관심사, 성공을 측정할 방법에 대해 가능한 한 많은 컨텍스트를 제공하십시오. 초기 설명에 더 많은 세부 사항이 있으면 채팅에서 주고받는 일이 줄어듭니다. 더 완전한 프롬프트 템플릿은 [가상 코치 역할 플레이를 위한 재질 모으기](/help/migrated/authors/feature-summary/virtual-coach/gather-materials-for-virtual-coach-role-play.md)를 참조하세요.
-
 5. **역할극을 게시한 후에 편집할 수 있습니까?**
 예. 페르소나 설정, 주제 및 기타 구성에 대한 변경 내용은 게시되지 않은 역할 수행에 즉시 적용됩니다. 역할극이 이미 게시되어 학습자에게 할당된 경우 학습자가 최신 버전을 볼 수 있도록 변경한 후 다시 게시합니다.
+
+   **예외:** 게시 후 네 가지 설정이 잠기며 편집할 수 없습니다. 합격 점수, 주제 두께, 지식/스타일 비율 및 학습자가 자신의 프레젠테이션을 업로드하도록 허용 토글 이러한 항목을 잠그면 점수, 완료 데이터 및 보고가 일관되게 유지되므로 모든 학습자는 동일한 표준을 기준으로 측정됩니다. 자세한 내용은 [게시 후 잠긴 설정](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md#settings-locked-after-publishing)을 참조하세요.
 
 일반적인 제품, 라이선스 및 관리자 질문은 [Adobe Learning Manager Virtual Coach FAQ](/help/migrated/authors/feature-summary/virtual-coach/virtual-coach-faq.md)를 참조하세요.
 

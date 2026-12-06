@@ -3,9 +3,9 @@ description: AI 클라이언트가 학습자의 교육에 안전하게 도달할
 jcr-language: en_us
 title: 모델 컨텍스트 프로토콜 서버 구성
 exl-id: 3130c36d-e63e-4cd6-b0ed-561371b9b261
-source-git-commit: 89aa1b5ab02eed8a61507ab162fcbbd384e6c5fc
+source-git-commit: 7e1fc94ef04248d9fe863ceedd7c9b2b4d9e5e97
 workflow-type: tm+mt
-source-wordcount: '694'
+source-wordcount: '740'
 ht-degree: 1%
 ---
 
@@ -29,23 +29,23 @@ ht-degree: 1%
    * **서버 이름:** 최대 50자의 이름을 입력하십시오.
    * **설명:** 최대 150자의 간단한 설명을 입력하십시오.
    * **URL:** 회사 또는 응용 프로그램 URL을 입력하십시오.
-   * **리디렉션 도메인:** 연결할 각 AI 클라이언트의 도메인(예: [http://\*.chatgpt.com](https://encoded-592c9deb-987b-4562-aa3c-9fa3d37d83e9.uri/http%3a%2f%2f*.chatgpt.com) 또는 [http://\*.claude.ai](https://encoded-592c9deb-987b-4562-aa3c-9fa3d37d83e9.uri/http%3a%2f%2f*.claude.ai))을 입력하십시오. 이 필드는 필수입니다.
+   * **리디렉션 도메인:** 연결할 각 AI 클라이언트의 HTTPS 도메인을 한 줄에 하나씩 입력하십시오. 예를 들어 https://chatgpt.com 또는 https://claude.ai을 입력합니다. 전체 콜백 URL이 아닌 도메인만 입력하고 경로 또는 쿼리 매개 변수를 포함하지 않습니다. 이 필드는 필수입니다.
 
-   ![](assets/2_Administrator--Configure-MCP-image1.png)
+   ![](/help/migrated/administrators/feature-summary/assets/2_Administrator--Configure-MCP-image1.png)
 
 5. **다음**&#x200B;을 선택합니다.
 6. **사용 가능한 도구** 페이지에서 서버가 표시하는 학습자 도구를 검토합니다. MCP 도구에 대한 자세한 상황별 설명 및 목적 중심 설명을 제공합니다.각 도구에 대한 자세한 컨텍스트 설명을 제공합니다. 정확한 설명은 MCP 호환 클라이언트가 적절한 도구를 선택하고 호출할 수 있도록 도와줍니다. 도구의 목적, 지원되는 작업, 예상 입력 및 일반적인 사용 사례를 포함합니다.
 
-   ![](assets/2_Administrator--Configure-MCP-image2.png)
+   ![](/help/migrated/administrators/feature-summary/assets/2_Administrator--Configure-MCP-image2.png)
 
    도구가 선택된 시기 및 도구가 응답하는 방법을 결정하는 지침을 보려면 각 도구에 대해 **보기**&#x200B;를 선택합니다.
 
-   ![](assets/2_Administrator--Configure-MCP-image3.png)
+   ![](/help/migrated/administrators/feature-summary/assets/2_Administrator--Configure-MCP-image3.png)
 
 7. 왼쪽 탐색 창에서 **클라이언트 자격 증명**&#x200B;을 선택합니다.
 8. **MCP 끝점 URL**, **클라이언트 ID** 및 **보안 키**&#x200B;를 복사합니다. 각 값 옆의 **복사**&#x200B;를 선택합니다.
 
-   ![](assets/2_Administrator--Configure-MCP-image4.png)
+   ![](/help/migrated/administrators/feature-summary/assets/2_Administrator--Configure-MCP-image4.png)
 
 9. **닫기**&#x200B;를 선택합니다.
 
@@ -62,16 +62,16 @@ ht-degree: 1%
 1. **사용 가능한 도구** 페이지에서 도구에 대한 **작업** 메뉴를 선택합니다.
 2. **MCP 도구 구성** \> **편집**&#x200B;을 선택합니다.
 
-   ![](assets/2_Administrator--Configure-MCP-image5.png)
+   ![](/help/migrated/administrators/feature-summary/assets/2_Administrator--Configure-MCP-image5.png)
 
 3. **도구 편집** 대화 상자에서 **지침/설명**&#x200B;을 업데이트하세요.
 
-   ![](assets/2_Administrator--Configure-MCP-image6.png)
+   ![](/help/migrated/administrators/feature-summary/assets/2_Administrator--Configure-MCP-image6.png)
 
 4. **예제 프롬프트**&#x200B;에서 프롬프트를 편집합니다. 프롬프트를 추가하려면 **다른 예제 추가**&#x200B;를 선택합니다.
 5. **저장**&#x200B;을 선택합니다.
 
-도구를 원래 말로 되돌리려면 도구의 **동작** 메뉴를 선택한 다음 **MCP 도구 구성** \> **재설정**&#x200B;을 선택합니다.
+도구를 원래 말로 되돌리려면 도구의 **동작** 메뉴를 선택한 다음 **MCP 도구 구성** > **재설정**&#x200B;을 선택합니다.
 
 ## MCP 서버 편집
 
@@ -101,6 +101,9 @@ ht-degree: 1%
 
 **AI 클라이언트가 잘못된 도구를 사용합니다.**
 변경한 도구 설명을 검토합니다. **재설정**&#x200B;을 선택하여 원래 단어를 복원합니다.
+
+**설치하는 동안 [다음]을 선택하면 &quot;경로 또는 쿼리 매개 변수를 제공하지 않음&quot;이 반환됩니다.**
+응용 프로그램 세부 정보 페이지에서 **도메인 리디렉션**&#x200B;을 확인하십시오. 전체 콜백 URL을 HTTPS 도메인으로 바꿉니다. 예를 들어 https://claude.ai/api/mcp/auth_callback 을 https://claude.ai으로 바꿉니다. 쿼리 매개 변수를 제거한 다음 설치를 계속합니다.
 
 ## 모범 사례
 
