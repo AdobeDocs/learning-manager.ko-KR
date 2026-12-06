@@ -6,9 +6,9 @@ exl-id: 7047c89f-5f1c-4e0a-a908-20ef0eb9667d
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: c061ccbefe8d40154220587796062d335e35de77
+source-git-commit: d0e6ca1bc7e74c18b555ee253caae2ee4b7c8943
 workflow-type: tm+mt
-source-wordcount: '2307'
+source-wordcount: '2430'
 ht-degree: 1%
 ---
 # Adobe Learning Manager의 고급 설정
@@ -322,6 +322,23 @@ Adobe Learning Manager의 **휴일** 설정을 사용하면 조직 전체의 휴
 실제 또는 가상 강의실 위치의 라이브러리를 만들고 관리합니다. 작성자와 책임자는 이러한 위치를 사용하여 ILT(강사 주도 교육) 이벤트를 설정할 수 있습니다. 이 기능을 사용하면 인원 제한 및 위치 정보와 같은 강의실 세부 정보를 미리 구성하고 쉽게 액세스할 수 있습니다.
 
 자세한 내용은 [Adobe Learning Manager에서 강의실 위치 추가](/help/migrated/administrators/feature-summary/classroom.md)를 참조하십시오.
+
+## 공개 카탈로그
+
+Adobe Learning Manager의 공개 카탈로그 설정을 사용하면 책임자가 로그인할 필요 없이 방문자가 학습 콘텐츠에 액세스할 수 있습니다. 관리자는 공개적으로 사용할 수 있는 카탈로그를 제어하고, 검색 엔진 및 AI 도우미가 공개 학습 페이지를 검색하는 방법을 구성하고, 서비스 끝점 및 허용된 도메인을 사용하여 사용자 정의 또는 헤드리스 학습 경험에 대한 데이터 전달을 설정할 수 있습니다.
+
+<!-- Administrators can control which catalogs are publicly available, enable content playback for eligible learning modules, and configure how search engines and AI assistants discover public learning pages.-->
+
+**주요 사항**
+
+- 특정 카탈로그를 선택하거나 모든 카탈로그를 공개적으로 액세스할 수 있도록 합니다.
+- 방문자가 로그인하지 않고도 강의, 학습 경로 및 인증을 검색할 수 있습니다.
+  <!-- Enable content playback for supported self-paced learning modules marked for public consumption by authors.-->
+- 공개 검색 기능을 구성하고 검색 및 AI 크롤러에 대한 액세스를 제어합니다.
+- 기본 및 개별 학습 개체 메타데이터를 구성합니다.
+- 사용자 정의 또는 헤드리스 학습 환경에 대한 데이터 전송 설정을 관리합니다.
+
+자세한 내용은 [Adobe Learning Manager에 로그인하지 않은 학습](../non-logged-in-experience.md)을(를) 참조하십시오.
 
 ## 보고서
 

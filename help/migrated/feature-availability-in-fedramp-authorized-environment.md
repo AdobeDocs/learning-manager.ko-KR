@@ -5,9 +5,9 @@ jcr-language: en-us
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: c061ccbefe8d40154220587796062d335e35de77
+source-git-commit: 578cc81fe946d8c363bee0887abd66254e330c70
 workflow-type: tm+mt
-source-wordcount: '177'
+source-wordcount: '166'
 ht-degree: 2%
 ---
 
@@ -35,7 +35,6 @@ FedRAMP 보안 및 준수 요구 사항의 일환으로 현재 FedRAMP 인증 �
 | [게임화 감사 보고서](/help/migrated/administrators/feature-summary/reports.md#gamification-audit-trail-report) | 지원되지 않음 |
 | [GSD 보고서](/help/migrated/administrators/feature-summary/group-success-dashboard.md) | 지원되지 않음 |
 | [L1 보고서](/help/migrated/administrators/feature-summary/l1-feedback-form.md) | 지원되지 않음 |
-| [Experience Builder에 로그인하지 않은 환경](/help/migrated/administrators/feature-summary/experience-builder/non-logged-in-experience.md) | 지원되지 않음 |
-| [학습자용 임시 방문 모드](/help/migrated/administrators/feature-summary/non-logged-in-experience-learners.md) | 지원되지 않음 |
+| [로그인하지 않은 환경](./administrators/feature-summary/non-logged-in-experience.md) | 지원되지 않음 |
 
 

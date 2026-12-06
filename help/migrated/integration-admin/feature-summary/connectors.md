@@ -6,9 +6,9 @@ contentowner: mmanuel
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: c061ccbefe8d40154220587796062d335e35de77
+source-git-commit: 881f7084eee643e8f3e91f89961332e310a6252b
 workflow-type: tm+mt
-source-wordcount: '1426'
+source-wordcount: '1457'
 ht-degree: 6%
 ---
 
@@ -244,7 +244,11 @@ Microsoft의 강력한 비즈니스 인텔리전스 플랫폼과 메트릭을 �
 - 헤드리스 학습 경험 생성.
 - 고급 검색 및 필터링 기능.
 
-자세한 내용은 [교육 데이터 액세스 커넥터](/help/migrated/integration-admin/feature-summary/training-data-access-connector.md)를 참조하십시오.
+>[!NOTE]
+> 
+> 2026년 12월 M47 릴리스부터 TDA(교육 데이터 액세스) 커넥터는 더 이상 사용되지 않습니다. 책임자는 공개 카탈로그 활성화 설정을 통해 교육 메타데이터에 대한 임시 방문 액세스를 활성화해야 합니다.
+
+자세한 내용은 [공개 카탈로그 활성화](../../administrators/feature-summary/non-logged-in-experience.md)를 참조하세요.
 
 ## 전자 상거래 및 마케팅 커넥터
 

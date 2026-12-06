@@ -3,9 +3,9 @@ description: AI 클라이언트가 Adobe Learning Manager에 한 번 액세스�
 jcr-language: en_us
 title: AI 클라이언트를 Adobe Learning Manager에 연결
 exl-id: dfb3d08d-405d-468c-9126-71a345815d5c
-source-git-commit: 89aa1b5ab02eed8a61507ab162fcbbd384e6c5fc
+source-git-commit: 4dd14225ae90a344f9090e7a415077c3b449240b
 workflow-type: tm+mt
-source-wordcount: '232'
+source-wordcount: '271'
 ht-degree: 0%
 ---
 
@@ -19,11 +19,11 @@ ht-degree: 0%
 2. 커넥터 목록에서 Adobe Learning Manager 커넥터를 찾습니다.
 3. **연결**&#x200B;을 선택합니다.
 4. 연결을 인증하고 메시지가 표시되면 Adobe Learning Manager 계정 세부 정보를 제공합니다.
-5. 학습에 대해 질문해 보십시오. [학습자를 위한 샘플 프롬프트](/help/migrated/learners/feature-summary/sample-prompts-for-learners.md)에 대해 자세히 알아보세요.
+5. 학습에 대해 질문해 보십시오. 아이디어는 [학습자를 위한 샘플 프롬프트](/help/migrated/learners/feature-summary/sample-prompts-for-learners.md)를 참조하세요.
 
 >[!NOTE]
 >
->한 번 인증하면 됩니다. 요청은 자체 권한으로 실행되므로 Adobe Learning Manager에서 액세스할 수 있는 항목만 표시됩니다.
+>한 번 인증하면 됩니다. 요청은 자체 권한으로 실행되므로 Adobe Learning Manager에서 액세스할 수 있는 항목만 표시됩니다. 학습 콘텐츠와 관련된 질문에 대한 답변은 Adobe Learning Manager Learning Assistant의 답변과 단어, 서식 및 세부 정보 수준이 다를 수 있습니다. AI 클라이언트는 자체 모델과 지침을 사용하여 표시된 대답을 구성합니다. 이것은 예상된 동작입니다.
 
 ## 문제 해결
 

@@ -7,9 +7,9 @@ exl-id: ae9251b6-5326-42c2-881e-2ab3393d9e17
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: ef9a0b2025b894d8bf1211ab868d6a8e21426570
+source-git-commit: 20a0924f2fb9abe907806aae75fc4da118c33c84
 workflow-type: tm+mt
-source-wordcount: '40424'
+source-wordcount: '40487'
 ht-degree: 55%
 ---
 # Adobe Learning Manager 릴리스 정보
@@ -20,7 +20,7 @@ ht-degree: 55%
   <tr>
    <td><img src="assets/cp-prime-appicon-88x84.png"></td>
    <td>
-    <p><a href="https://business.adobe.com/kr/products/learning-manager/adobe-learning-manager.html">Adobe Learning Manager</a> was launched in August 2015. As part of our continuous improvement efforts to enhance the product, we have been rolling out regular updates. Read on to know the features enhanced/issues fixed in update releases.<br></p></td>
+    <p><a href="https://business.adobe.com/products/learning-manager/adobe-learning-manager.html">Adobe Learning Manager</a> was launched in August 2015. As part of our continuous improvement efforts to enhance the product, we have been rolling out regular updates. Read on to know the features enhanced/issues fixed in update releases.<br></p></td>
   </tr>
  </tbody>
 </table>
@@ -77,15 +77,15 @@ Adobe Learning Manager 2026년 12월 릴리스에는 Report Builder 차트와 �
 
 [자세히 알아보기](/help/migrated/administrators/feature-summary/safe-exam-browser.md)
 
-**로그인하지 않는 개선 사항:** 이제 Learning Manager에서 사용자가 로그인하지 않고도 학습 콘텐츠에 대한 액세스를 제어할 수 있습니다.
+**로그인하지 않은 환경 개선 사항:** Adobe Learning Manager은 관리자가 학습 콘텐츠에 대한 공개 액세스를 관리하고 로그인하지 않은 방문자, 검색 엔진 및 AI 도우미가 학습 항목을 검색하는 방법을 제어할 수 있는 중앙 집중식 구성 페이지인 공개 카탈로그를 도입합니다.
 
-* **로그인하지 않고 콘텐츠 사용:** 관리자는 계정에 대해 로그인하지 않은 액세스 권한을 켜거나 끕니다. 작성자는 로그인하지 않고도 전체 과정 또는 특정 모듈을 사용할 수 있게 됩니다. 학습 경로 및 인증은 강의 설정을 따릅니다. 자가 진행식 콘텐츠만 지원됩니다.
-* **공개 카탈로그:** 관리자가 공개 아카데미에 표시할 카탈로그를 선택합니다.
-* **검색 엔진 및 AI 도우미(베타)에 의한 검색:** 공개 학원은 검색 엔진 및 AI 도우미에 의해 검색될 수 있습니다. 각 아카데미는 자체 사이트맵과 robots.txt를 가져오며 Learning Manager는 메타 제목, 메타 설명 및 구조화된 데이터를 자동으로 생성합니다. 이 기능을 사용하려면 기본 Adobe Learning Manager에서 사용자 정의 도메인이 필요합니다.
+통합 책임자가 이전에 사용할 수 있었던 TDA(교육 데이터 액세스) 커넥터는 더 이상 사용되지 않으며, 이제 해당 기능을 공개 카탈로그 설정에서 사용할 수 있습니다.  관리자는 공개 카탈로그 설정의 데이터 전달에서 허용 목록 도메인 및 데이터 검색을 관리하고 서비스 끝점을 검색할 수 있습니다.
 
->[!NOTE]
->
->이 기능에 대한 설명서는 곧 제공될 예정입니다.
+**공개 카탈로그의 작동 방식**
+
+* 관리자는 고급 설정에서 공개 카탈로그를 활성화하고, 공개 아카데미에 표시할 카탈로그를 선택한 다음 검색 엔진 및 AI 도우미가 공개 학습 페이지를 검색하는 방법을 제어할 수 있습니다. Adobe Learning Manager은 또한 자동으로 생성된 사이트맵, robots.txt 파일 및 구조화된 데이터를 통해 검색 기능을 지원합니다. 자세한 내용은 [로그인하지 않은 환경](../administrators/feature-summary/non-logged-in-experience.md)을 참조하세요.
+* 작성자는 공개 카탈로그를 통해 사용할 수 있는 학습 콘텐츠를 만들고 관리할 수 있습니다. 자세한 내용은 [로그인하지 않은 과정 만들기](/help/migrated/authors/feature-summary/non-logged-in-course.md)를 참조하세요.
+* 학습자는 로그인하지 않고도 공개적으로 사용 가능한 학습 콘텐츠를 탐색하고, 검색 엔진과 AI 비서를 통해 관련 학습 기회를 발굴할 수 있습니다. 자세한 내용은 [로그인하지 않고 강의 탐색](../learners/feature-summary/non-logged-in-course-learners.md)을 참조하세요.
 
 **가상 코치:** 가상 코치는 AI로 구동되는 역할 수행 및 코칭 솔루션으로, 학습자가 사실적인 직장 대화를 연습할 수 있도록 합니다. 9개 언어를 지원하며, 개별 작업 지원으로 사용하거나 강의에 내장할 수 있습니다.
 
@@ -701,7 +701,7 @@ UI 로케일이 영어 이외의 언어로 설정된 경우 강의실 위치 페
 4. 왼쪽 탐색 패널에서 학습자로 이동합니다.
    ![](assets/instructor-send-email1.png)
 5. 학습자 목록에서 학습자를 선택합니다.
-6. 오른쪽 상단에는 **작업** 드롭다운 목록이 열려 더 많은 옵션(회색으로 표시된 옵션 포함)을 표시합니다. **모든 사용자에게 전자 메일 보내기**&#x200B;는 옵션 중 하나입니다.
+6. 오른쪽 상단에는 **작업** 드롭다운 목록이 열려 더 많은 옵션(회색으로 표시된 옵션 포함)을 표시합니다. **모든 사용자에게 전자 메일 보내기**는 옵션 중 하나입니다.
    ![](assets/instructor-send-email2.png)
 
 **삭제된 사용자 자동 제거:** 삭제된 사용자 자동 제거는 삭제에 필요한 최소 기간으로 1년으로 설정되었습니다. 이 기능은 &quot;일&quot;의 숫자로도 사용할 수 있도록 개선되었습니다. 관리자는 이제 고객 성공 관리자에게 연락하여 이 변경 사항을 요청하고 백엔드에서 해당 변경 사항을 변경할 수 있습니다.
@@ -1074,7 +1074,7 @@ Fluidic Player에 대한 자세한 내용은 이 [문서](/help/migrated/learner
 
 * 콘텐츠 모듈을 새 버전으로 업데이트한 후 강의를 완료한 학습자가 강의를 다시 방문할 때 흰색 화면이 표시되는 문제를 수정했습니다.
 
-또한 Adobe Learning Manager에 적용 예정인 변경 사항에 대한 자세한 내용은 이 [문서](https://experienceleague.adobe.com/ko/docs/learning-manager/using/introduction/upcoming-changes-in-adobe-learning-manager)를 참조하세요.
+또한 Adobe Learning Manager에 적용 예정인 변경 사항에 대한 자세한 내용은 이 [문서](https://experienceleague.adobe.com/en/docs/learning-manager/using/introduction/upcoming-changes-in-adobe-learning-manager)를 참조하세요.
 
 +++
 
@@ -2554,7 +2554,7 @@ Learning Manager 2020년 4월 릴리스는 다음 사항에 초점을 맞추었�
 
 학습자는 외부 인증서를 열고 pdf, 텍스트 또는 이미지 파일과 같은 에셋을 업로드할 수 있습니다.
 
-자세한 내용은 [***외부 인증서 에셋 업로드***](../learners/feature-summary/ipad-android-tablet-users.md#externalcert)&#x200B;를 참조하세요.**&#x200B;**
+자세한 내용은 [***외부 인증서 에셋 업로드***](../learners/feature-summary/ipad-android-tablet-users.md#externalcert)&#x200B;를 참조하세요.****
 
 ### 이번 릴리스에서 수정된 문제 {#issuesfixedinthisrelease}
 
@@ -2873,7 +2873,7 @@ Adobe Connect에서 고객은 Connect에서 이미 만든 기존 회의실을 �
 
 ### 새로운 기능 및 향상된 기능 {#Newandenhancedfeatures-5}
 
-**내부 및 외부 사용자에 대한 소셜 학습에서 범위 분리**&#x200B;책임자는 내부 및 외부 학습자에 대해 별도의 범위를 정의할 수 있습니다. 두 가지 새로운 내부 사용자와 외부 사용자용 섹션이 있습니다. 두 섹션 모두에서 학습자 그룹에 대한 범위를 정의할 수 있습니다. 내부 사용자에 대해 사용자 특성 값을 정의할 수 있습니다. 외부 사용자의 경우 학습자가 같은 소셜 공간을 공유할 수 있는 외부 프로필을 정의할 수 있습니다. 자세한 내용은 [***범위 설정***](../administrators/feature-summary/social-learning-configurations-as-an-admin.md#scopesettings)&#x200B;을 참조하십시오.  **소셜 보드의 소셜 제한 생성**&#x200B;모든 학습자의 보드 생성을 제한하고 보드를 효과적으로 중재하려면 관리자는 선택한 사용자 그룹에게 보드를 생성할 수 있는 권한을 부여할 수 있습니다. 관리자는 소셜 학습에 참여하는 모든 학습자가 아닌, 선택한 그룹만 보드를 생성할 수 있도록 제한할 수 있습니다. 자세한 내용은 [***보드 생성 권한***](../administrators/feature-summary/social-learning-configurations-as-an-admin.md#permission)&#x200B;을 참조하십시오.  **학습자에게 비어있는 활성 필드만 표시**&#x200B;관리자는 값이 입력된 후에 활성 필드를 표시하거나 숨기는 것을 선택할 수 있습니다. 자세한 내용은 [***사용자 표시***](../administrators/feature-summary/add-users-user-groups.md#activefields)&#x200B;를 참조하십시오.  **내부 사용자가 지정된 비활성화 기간에 삭제됨**&#x200B;관리자가 학습자가 지정된 기간 동안 비활성화를 유지하는 경우 내부 학습자를 삭제하는 기간(일별로)을 설정할 수 있습니다. 자세한 내용은 ***[사용자 자동 삭제](../administrators/feature-summary/settings.md#autodelete)를 &#x200B;***.  **바닥글의 사용자 지정**&#x200B;관리자는 바닥글에 링크를 추가하고 사용자 지정할 수 있습니다. 링크는 다양한 로케일에 대해 사용자 정의될 수도 있습니다. 또한, 바닥글에 &#39;책임자에게 문의&#39; 링크를 추가하는 기존 방법을 **바닥글 링크** 섹션에서 확인할 수 있습니다. 자세한 내용은 [***바닥글 링크 사용자 정의***](../administrators/feature-summary/settings.md#footer)&#x200B;를 참조하십시오.
+**내부 및 외부 사용자에 대한 소셜 학습에서 범위 분리**&#x200B;책임자는 내부 및 외부 학습자에 대해 별도의 범위를 정의할 수 있습니다. 두 가지 새로운 내부 사용자와 외부 사용자용 섹션이 있습니다. 두 섹션 모두에서 학습자 그룹에 대한 범위를 정의할 수 있습니다. 내부 사용자에 대해 사용자 특성 값을 정의할 수 있습니다. 외부 사용자의 경우 학습자가 같은 소셜 공간을 공유할 수 있는 외부 프로필을 정의할 수 있습니다. 자세한 내용은 [***범위 설정***](../administrators/feature-summary/social-learning-configurations-as-an-admin.md#scopesettings)&#x200B;을 참조하십시오.  **소셜 보드의 소셜 제한 생성**&#x200B;모든 학습자의 보드 생성을 제한하고 보드를 효과적으로 중재하려면 관리자는 선택한 사용자 그룹에게 보드를 생성할 수 있는 권한을 부여할 수 있습니다. 관리자는 소셜 학습에 참여하는 모든 학습자가 아닌, 선택한 그룹만 보드를 생성할 수 있도록 제한할 수 있습니다. 자세한 내용은 [***보드 생성 권한***](../administrators/feature-summary/social-learning-configurations-as-an-admin.md#permission)&#x200B;을 참조하십시오.  **학습자에게 비어있는 활성 필드만 표시**&#x200B;관리자는 값이 입력된 후에 활성 필드를 표시하거나 숨기는 것을 선택할 수 있습니다. 자세한 내용은 [***사용자 표시***](../administrators/feature-summary/add-users-user-groups.md#activefields)&#x200B;를 참조하십시오.  **내부 사용자가 지정된 비활성화 기간에 삭제됨**&#x200B;관리자가 학습자가 지정된 기간 동안 비활성화를 유지하는 경우 내부 학습자를 삭제하는 기간(일별로)을 설정할 수 있습니다. 자세한 내용은 ***[사용자 자동 삭제](../administrators/feature-summary/settings.md#autodelete)를 ***.  **바닥글의 사용자 지정**&#x200B;관리자는 바닥글에 링크를 추가하고 사용자 지정할 수 있습니다. 링크는 다양한 로케일에 대해 사용자 정의될 수도 있습니다. 또한, 바닥글에 &#39;책임자에게 문의&#39; 링크를 추가하는 기존 방법을 **바닥글 링크** 섹션에서 확인할 수 있습니다. 자세한 내용은 [***바닥글 링크 사용자 정의***](../administrators/feature-summary/settings.md#footer)&#x200B;를 참조하십시오.
 
 ### 이 릴리스의 알려진 문제 {#Knownissuesinthisrelease-2}
 
@@ -3558,7 +3558,7 @@ Fluidic Player의 개선 사항은 비디오에만 적용됩니다.
 
 ### 향상된 성능 {#enhancement}
 
-이 업데이트의 일부로 Learning Manager는 응용 프로그램 사용자에게 업데이트를 위한 끝점 <!-- [PATCH/users/{id}](<https://learningmanager.adobe.com/docs/Learning>Managerapi/v1/#!/user/patch_users_id) -->을(를) 제공합니다. 책임자 역할이라면 이 API 엔드포인트에 접근할 수 있습니다. 이 엔드포인트&#x200B;**&#x200B;** 사용하여 다음과 같은 Learning Manager 사용자 정보를 업데이트할 수 있습니다.
+이 업데이트의 일부로 Learning Manager는 응용 프로그램 사용자에게 업데이트를 위한 끝점 <!-- [PATCH/users/{id}](<https://learningmanager.adobe.com/docs/Learning>Managerapi/v1/#!/user/patch_users_id) -->을(를) 제공합니다. 책임자 역할이라면 이 API 엔드포인트에 접근할 수 있습니다. 이 엔드포인트**** 사용하여 다음과 같은 Learning Manager 사용자 정보를 업데이트할 수 있습니다.
 
 * 이름
 * 전자 메일
@@ -4068,7 +4068,7 @@ FTP를 사용한 CSV 자동 업로드 기능의 경우 관리자는 CSV 업로�
 
 **전자 메일 템플릿**
 
-* 외부 그룹을 나타내는 데 사용된 **파트너**&#x200B;라는 단어를&#x200B;**&#x200B;**&#x200B;**&#x200B;** 전자 메일 템플릿 제목과 본문에서 제거했습니다. 외부 그룹을 반드시 파트너라고 부르지는 않습니다.\
+* 외부 그룹을 나타내는 데 사용된 **파트너**&#x200B;라는 단어를&#x200B;******** 전자 메일 템플릿 제목과 본문에서 제거했습니다. 외부 그룹을 반드시 파트너라고 부르지는 않습니다.\
   **참고:** 기본 템플릿이 이미 수정된 경우에는 이 업데이트된 템플릿이 나타나지 않습니다. 업데이트된 템플릿을 보려면 **템플릿 미리 보기** 대화 상자에서 **을(를) 원본**&#x200B;으로 되돌리기를 클릭합니다.
 
 * **생성된 프로필(자가 등록)**&#x200B;과&#x200B;**생성된 프로필(외부 사용자/파트너)** 전자 메일 템플릿을 편집하면 관리자가 받은 전자 메일에 있는 URL을 클릭할 수 없습니다. 이 문제는 수정되었습니다.

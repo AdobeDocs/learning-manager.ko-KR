@@ -3,10 +3,10 @@ user-guide-title: Adobe Learning Manager 안내서
 breadcrumb-title: Learning Manager
 user-guide-description: Adobe Learning Manager 설명서
 nudge: true
-source-git-commit: f00d2be7e631c4c16cde39f504897731a12acd37
+source-git-commit: a5927951997c5901a39d8c8c040d9996eca4435f
 workflow-type: tm+mt
-source-wordcount: '1941'
-ht-degree: 32%
+source-wordcount: '1948'
+ht-degree: 31%
 ---
 
 # Adobe Learning Manager 사용자 가이드 {#using}
@@ -67,6 +67,7 @@ ht-degree: 32%
     * [활성 필드](/help/migrated/administrators/feature-summary/active-fields.md)
   * [안전한 시험 브라우저 활성화](./administrators/feature-summary/safe-exam-browser.md)
   * [강의실 위치 추가](administrators/feature-summary/classroom.md)
+  * [Adobe Learning Manager에 로그인하지 않은 학습](/help/migrated/administrators/feature-summary/non-logged-in-experience.md)
   * [강의 인스턴스 및 학습 경로 만들기](administrators/feature-summary/courses.md)
   * [그룹(팀) 제출 및 루브릭 기반 평가](/help/migrated/administrators/feature-summary/team-submissions-and-rubrics.md)
   * [모듈 액세스 시간 제어](/help/migrated/administrators/feature-summary/module-access-time-control.md)
@@ -88,7 +89,6 @@ ht-degree: 32%
       * [개요](/help/migrated/administrators/feature-summary/experience-builder/customization-overview.md)
       * [Experience Builder 사용자 정의](/help/migrated/administrators/feature-summary/experience-builder/customization-experience-builder.md)
     * [Experience Builder 지침 및 제한 사항](/help/migrated/administrators/feature-summary/experience-builder/experience-builder-guidelines.md)
-    * [Experience Builder에 로그인하지 않은 경험](/help/migrated/administrators/feature-summary/experience-builder/non-logged-in-experience.md)
     * [자가 등록을 위해 로그인하지 않은 메뉴 URL 사용](/help/migrated/administrators/feature-summary/experience-builder/non-logged-in-menu-url-self-registration.md)
   * 설정 {#settings}
     * [개요](/help/migrated/administrators/feature-summary/settings/settings-overview.md)
@@ -170,7 +170,6 @@ ht-degree: 32%
   * [스킬 도메인으로 스킬 매핑](administrators/feature-summary/curation-skills.md)
   * [기본 확장성](administrators/feature-summary/native-extensibility.md)
   * [다중 등록](administrators/feature-summary/multiple-enrollment.md)
-  * [학습자용 임시 방문 모드](administrators/feature-summary/non-logged-in-experience-learners.md)
   * [학습 프로그램](administrators/feature-summary/learning-programs.md)
   * [제품 용어](administrators/feature-summary/product-terminology.md)
 * 통합 책임자 {#integration}
@@ -203,7 +202,7 @@ ht-degree: 32%
     * [Webhook](/help/migrated/integration-admin/feature-summary/webhooks.md)
     * [Webhook 사용 안내서](/help/migrated/integration-admin/feature-summary/webhooks-usage-guide.md)
     * [강사의 LO 인스턴스 편집에 대한 Webhook 이벤트](/help/migrated/integration-admin/feature-summary/webhook-instructor-edits.md)
-    * [Webhook을 사용한 Go1 완료 추적](/help/migrated/integration-admin/feature-summary/go1-webhooks.md)
+    * Webhook을 사용한 [Go1 완료 추적](/help/migrated/integration-admin/feature-summary/go1-webhooks.md)
   * [신빙하](integration-admin/feature-summary/credly-integration.md)
   * [학습 도구 상호 운용성](/help/migrated/integration-admin/feature-summary/learning-tools-interoperability.md)
   * [LTI 딥 링크](/help/migrated/integration-admin/feature-summary/lti-deep-links.md)
@@ -226,6 +225,7 @@ ht-degree: 32%
   * [사용자 로그인](authors/feature-summary/user-login.md)
   * [콘텐츠 라이브러리](authors/feature-summary/content-library.md)
   * [강의 생성, 수정 및 게시](authors/feature-summary/courses.md)
+  * [로그인하지 않은 과정 만들기](./authors/feature-summary/non-logged-in-course.md)
   * [안전한 시험 브라우저로 강의 생성](./authors/feature-summary/create-a-course-with-safe-exam-browser.md)
   * [학습 경로 만들기](/help/migrated/authors/feature-summary/create-learning-path.md)
   * [카탈로그](authors/feature-summary/catalogs.md)
@@ -311,6 +311,7 @@ ht-degree: 32%
   * [로그인](learners/feature-summary/user-login.md)
   * [프로필 설정](learners/feature-summary/settings.md)
   * [카탈로그](learners/feature-summary/catalogs.md)
+  * [공개 카탈로그에서 강의 탐색](../migrated/learners/feature-summary/non-logged-in-course-learners.md)
   * 가상 코치 {#virtualcoach}
     * [Virtual Coach로 역할 놀이 연습](learners/feature-summary/virtual-coach/practice-role-play-with-virtual-coach.md)
     * [Virtual Coach 성능 보고서 이해](learners/feature-summary/virtual-coach/understand-virtual-coach-performance-report.md)

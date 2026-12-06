@@ -6,7 +6,7 @@ exl-id: da46f186-3ff3-422a-af49-31c7405fd584
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: c061ccbefe8d40154220587796062d335e35de77
+source-git-commit: 20a0924f2fb9abe907806aae75fc4da118c33c84
 workflow-type: tm+mt
 source-wordcount: '1802'
 ht-degree: 0%
@@ -99,7 +99,7 @@ ALM(Adobe Learning Manager)의 사용자 정의 인증서를 사용하면 관리
 
 Experience Builder에 로그인하지 않은 환경을 통해 조직은 로그인하지 않은 사용자를 포함하여 모든 방문자에게 학습 콘텐츠 및 포털 페이지를 표시할 수 있습니다. 이 기능은 로그인 또는 등록을 요청하기 전에 교육 서비스의 부드럽고 브랜드 미리보기를 제공하여 잠재 학습자를 모으고, 알리고, 참여하도록 설계되었습니다.
 
-Experience Builder에서 [로그인하지 않은 환경](/help/migrated/administrators/feature-summary/experience-builder/non-logged-in-experience.md) 보기
+Experience Builder에서 [로그인하지 않은 환경](./administrators/feature-summary/non-logged-in-experience.md) 보기
 
 ## 고급 검색 개선 사항
 

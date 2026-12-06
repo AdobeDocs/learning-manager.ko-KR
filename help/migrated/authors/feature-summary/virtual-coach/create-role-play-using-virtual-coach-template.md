@@ -6,9 +6,9 @@ exl-id: f37e93ef-6d76-4b7c-b4c3-f3f8c57b143c
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: c061ccbefe8d40154220587796062d335e35de77
+source-git-commit: 374e4c4191fad77cf58e9261bc15b050cd5c074b
 workflow-type: tm+mt
-source-wordcount: '365'
+source-wordcount: '406'
 ht-degree: 0%
 ---
 
@@ -23,7 +23,9 @@ Virtual Coach의 **추천** 및 **사용 가능한 템플릿** 섹션에는 영�
 >[!TIP]
 >
 >템플릿을 선택해도 기본 구성으로 고정되지 않습니다. 개인 배경, 주제, 점수 가중치, 대화 열기를 포함한 모든 필드는 템플릿을 선택한 후 편집할 수 있습니다. 템플릿을 최종 디자인이 아닌 시작점으로 취급하십시오. 구성 가능한 각 필드에 대한 자세한 설명은 [가상 코치 역할 재생 만들기 및 게시](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md)를 참조하세요.
-
+>
+>
+>게시하기 전에 합격 점수, 주제 가중치, 지식/스타일 비율 및 학습자 프레젠테이션 업로드 옵션은 역할극이 게시될 때까지만 편집할 수 있습니다. 그 후에는 잠깁니다. 자세한 내용은 [게시 후 잠긴 설정](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md#settings-locked-after-publishing)을 참조하세요.
 
 1. 작성자로 Adobe Learning Manager에 로그인합니다.
 2. 왼쪽 탐색 창에서 **가상 코치**&#x200B;를 선택합니다.
