@@ -164,7 +164,7 @@ Adobe Learning Manager 자체를 학습자로 사용하기 위한 단계별 지�
 
 ### 학습자 액세스 토큰 획득 {#obtain-token}
 
-A2A 엔드포인트는 표준 Adobe Learning Manager OAuth 2.0 인증 코드 플로우를 사용합니다. 모든 OAuth URL은 에이전트 카드와 동일한 `<your-alm-domain>`을(를) 사용합니다. 자세한 내용은 [개발자 설명서](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual)에 있습니다.
+A2A 엔드포인트는 표준 Adobe Learning Manager OAuth 2.0 인증 코드 플로우를 사용합니다. 모든 OAuth URL은 에이전트 카드와 동일한 `<your-alm-domain>`을(를) 사용합니다. 자세한 내용은 [개발자 설명서](https://experienceleague.adobe.com/ko/docs/learning-manager/using/integration/developer-manual)에 있습니다.
 
 1. **응용 프로그램을 등록합니다.** 통합 책임자는 리디렉션 URL과 범위 `learner:read` 및 `learner:write`을(를) 사용하여 Adobe Learning Manager(*통합 책임자 → 응용 프로그램 → 등록*)에서 응용 프로그램을 만듭니다. 개인 설정된 학습 경로 저장과 같이 학습자의 데이터를 변경하는 작업에는 `learner:write`이(가) 필요합니다. `client_id` 및 `client_secret`을(를) 확인합니다.
 2. **로그인할 학습자를 보냅니다.**
